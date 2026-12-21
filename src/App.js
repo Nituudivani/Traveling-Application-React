@@ -5,7 +5,7 @@ import { BrowserRouter ,Routes,Route} from 'react-router-dom';
 import SignIn from './componets/SignIn/SignIn';
 import Signup from './componets/SignUp/Signup';
 import Cart from './pages/Cart/Cart';
-import { useEffect, useState } from 'react';
+import {useState } from 'react';
 import Notification from "./Notification"
 
 
